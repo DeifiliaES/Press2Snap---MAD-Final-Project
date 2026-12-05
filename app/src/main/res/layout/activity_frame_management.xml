@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF4F7">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage Photo Frames"
+            android:textColor="#D94F83"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Upload transparent PNG frames for your events."
+            android:textColor="#49323D"
+            android:textSize="14sp"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Event"
+            android:textColor="#49323D"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spFrameEvent"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Frame Name"
+            android:textColor="#49323D"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etFrameName"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Example: Pink Memories"
+            android:backgroundTint="#D94F83"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Photo Layout"
+            android:textColor="#49323D"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rgFrameLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+
+            <RadioButton
+                android:id="@+id/rbFrame2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2 Photos" />
+
+            <RadioButton
+                android:id="@+id/rbFrame4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="4 Photos"
+                android:checked="true" />
+
+            <RadioButton
+                android:id="@+id/rbFrame6"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="6 Photos" />
+
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnChooseFrame"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Uploud Frame"
+            android:backgroundTint="#D94F83" />
+
+        <TextView
+            android:id="@+id/tvSelectedFrame"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No image selected"
+            android:textColor="#49323D"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnUploadFrame"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Upload Frame"
+            android:backgroundTint="#D94F83" />
+
+        <ProgressBar
+            android:id="@+id/progressFrameUpload"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="gone"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+
+</ScrollView>
